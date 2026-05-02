@@ -1,0 +1,4 @@
+Score threshold: 700
+Proteins: 16201
+Edges: 473860
+Density: 0.001805
